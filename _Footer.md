@@ -1,0 +1,1 @@
+[python tutorials](https://docs.python.org/ja/3/tutorial/introduction.html)
